@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Model weights & checkpoints (too large for git — use releases or HuggingFace Hub)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+checkpoints/
+weights/
+
+# Datasets (download via notebooks)
+data/
+*.tar
+*.tar.gz
+*.zip
+*.nii
+*.nii.gz
+
+# MONAI cache
+persistent_cache/
+monai_cache/
+
+# Kaggle credentials
+kaggle.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & outputs
+*.log
+runs/
+outputs/
+results/
+wandb/
