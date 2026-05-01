@@ -127,8 +127,8 @@ Input Medical Scan
 
 | Notebook | Description | Open |
 |---|---|---|
-| `bvit-segment-training_brain.ipynb` | Full BViT training pipeline for Brain Tumor Segmentation on BraTS dataset. Includes BayesianLinear layers, DIoU loss, Bayesian inference, and clinical visualization. | [![Kaggle](images\brain_results\b608fa9d-82f0-43e6-ae13-0cf68409fa1d.png) |
-| `bvit-segment-training_pancreas.ipynb` | BViT training adapted for Pancreas segmentation on MSD Task07. Includes CT-specific preprocessing (HU windowing), CacheDataset, and uncertainty visualization. | [![Kaggle](images\pancreas_result\ed487338-8547-4a24-8366-c73740a82536.png) |
+| `bvit-segment-training_brain.ipynb` | Full BViT training pipeline for Brain Tumor Segmentation on BraTS dataset. Includes BayesianLinear layers, DIoU loss, Bayesian inference, and clinical visualization. | ![](images\brain_results\b608fa9d-82f0-43e6-ae13-0cf68409fa1d.png) |
+| `bvit-segment-training_pancreas.ipynb` | BViT training adapted for Pancreas segmentation on MSD Task07. Includes CT-specific preprocessing (HU windowing), CacheDataset, and uncertainty visualization. | ![](images\pancreas_result\ed487338-8547-4a24-8366-c73740a82536.png) |
 
 ---
 
